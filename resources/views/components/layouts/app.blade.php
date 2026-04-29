@@ -11,7 +11,7 @@
 <body class="flex flex-col min-h-screen bg-[#1e1e2e] text-[#cdd6f4]">
     <x-Navbar />
     <main class="flex-grow flex items-center justify-center">
-        {{ $slot }}
+        {{ $Card }}
     </main>
 
     <x-footer />
