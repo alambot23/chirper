@@ -9,6 +9,7 @@
         platform mikroblogging yang ramah,
         dimana pengguna dapat memposting pesan singkat yang disebut "chirps",
         melihat apa yang dikatakan orang lain, dan berinteraksi secara real time. </p>
+    <p class="mb-3">Sekarang ini Chriper sudah aktif secara online!</p>
 
     <a href="#"
         class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-[#1e1e2e] bg-[#f5e0dc] hover:bg-[#f2cdcd] rounded-xl transition">
